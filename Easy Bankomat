@@ -1,0 +1,15 @@
+access = False
+card_number = "0123 4567 8901 2345"
+card_pin = "1234"
+attempt = 1
+while attempt <= 3:
+    print("Введите пин код: ")
+    pin_number = input()
+    if pin_number == card_pin:
+        access = True
+        break
+    attempt += 1
+if access:
+    print("Добро пожаловать!")
+else:
+    print("Ваша карта заблокирована")
